@@ -1,0 +1,1 @@
+import{r as x,j as m}from"./index-t9jhyu9n.js";import{R as n}from"./react-apexcharts.min-puFs6Ul4.js";const j=({type:t,height:r,width:o="100%",getOptions:s,series:e,className:a})=>{const p=x.useMemo(()=>s(),[]);return m.jsx(n,{type:t,height:r,width:o,options:p,series:e,className:a})};export{j as A};

@@ -1,0 +1,1 @@
+import{u as s,S as o,d as S}from"./Select-ef7c0426.esm-iNe5Egaf.js";import{r as e}from"./index-t9jhyu9n.js";var n=e.forwardRef(function(a,t){var r=s(a);return e.createElement(o,S({ref:t},r))}),d=n;export{d as S};
