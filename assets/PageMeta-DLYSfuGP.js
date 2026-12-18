@@ -1,0 +1,1 @@
+import{l as n,u as c,bE as r,s as m}from"./index-D3ORoLF0.js";const p=({title:a})=>{const t=n(),{user:s}=c(),e=t?.workspace?.name||s?.companyDetails?.name||s?.company?.name||r;return m.useEffect(()=>{const o=a?`${a} | ${e}`:e;document.title=o},[a,e]),null};export{p as P};
