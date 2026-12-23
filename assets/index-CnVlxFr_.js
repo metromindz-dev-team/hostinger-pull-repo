@@ -1,0 +1,1 @@
+import{j as r}from"./index-BNp0PM7o.js";import o from"./index-G79pG9cM.js";import"./PageMeta-CYnuUEJq.js";import"./index-CKTHI4qY.js";/* empty css                   */import"./uploadUrl-BZJu0Pni.js";function n(){return r.jsx(o,{})}export{n as default};

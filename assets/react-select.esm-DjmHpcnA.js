@@ -1,0 +1,1 @@
+import{u as s,S as o,d as S}from"./Select-ef7c0426.esm-BSY4G-Bj.js";import{r as e}from"./index-BNp0PM7o.js";var n=e.forwardRef(function(a,t){var r=s(a);return e.createElement(o,S({ref:t},r))}),d=n;export{d as S};
